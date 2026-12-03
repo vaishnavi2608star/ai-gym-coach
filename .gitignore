@@ -14,4 +14,6 @@ Thumbs.db
 Main App/data.db
 
 # Logs
-*.log
+*.log.env
+
+.env
