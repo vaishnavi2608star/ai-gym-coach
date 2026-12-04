@@ -1,10 +1,14 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Real-time AI GYM Trainer</title>
+
     <link rel="stylesheet" href="style.css" />
+
     <style>
       @font-face {
         font-family: "Averta";
@@ -13,18 +17,21 @@
         font-style: normal;
       }
     </style>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&family=Instrument+Serif:ital,wght@0,400;1,400&display=swap"
       rel="stylesheet"
     />
   </head>
+
   <body>
     <!-- GRID OVERLAY -->
     <div class="grid-overlay" aria-hidden="true"></div>
 
-    <!-- NAV -->
+    <!-- NAVIGATION -->
     <nav class="nav">
       <div class="nav-logo">
         <span class="logo-bracket">(</span>AI GYM COACH<span
@@ -32,6 +39,7 @@
           >)</span
         >
       </div>
+
       <div class="nav-links">
         <a href="#visuals">Gallery</a>
         <a href="#demo">Demo</a>
@@ -39,7 +47,7 @@
       </div>
     </nav>
 
-    <!-- HERO -->
+    <!-- HERO SECTION -->
     <section class="hero" id="hero">
       <div class="hero-tag">
         <span class="dot"></span>
@@ -59,13 +67,14 @@
 
       <div class="hero-cta-row">
         <a
-          href="https://ai-realtime-gym-coach.streamlit.app/"
+          href="https://ai-gym-coach-fyt8ddqprqqm85sbvhi37o.streamlit.app/"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-primary"
           id="cta-button"
         >
           <span>Try it live</span>
+
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
             <path
               d="M3 8H13M13 8L9 4M13 8L9 12"
@@ -76,21 +85,26 @@
             />
           </svg>
         </a>
+
         <a href="#demo-video" class="btn-ghost">WATCH DEMO ↓</a>
       </div>
 
-      <!-- Live metrics strip -->
+      <!-- LIVE METRICS -->
       <div class="metrics-strip">
         <div class="metric">
           <span class="metric-val">100<span class="unit">ms</span></span>
           <span class="metric-label">Avg Latency</span>
         </div>
+
         <div class="metric-divider"></div>
+
         <div class="metric">
           <span class="metric-val">5<span class="unit">+</span></span>
           <span class="metric-label">Exercises</span>
         </div>
+
         <div class="metric-divider"></div>
+
         <div class="metric">
           <span class="metric-val">95<span class="unit">%</span></span>
           <span class="metric-label">Form Accuracy</span>
@@ -98,26 +112,32 @@
       </div>
     </section>
 
-    <!-- VISUAL SECTION -->
+    <!-- GALLERY SECTION -->
     <section class="visuals" id="visuals">
       <div class="section-header center-header">
         <span class="section-tag">// GALLERY</span>
-        <h2 class="section-title">Built for<br /><em>real athletes</em></h2>
+
+        <h2 class="section-title">
+          Built for<br />
+          <em>real athletes</em>
+        </h2>
       </div>
 
       <div class="card-grid">
-        <!-- Card 1 -->
+
+        <!-- IMAGE 1: SQUAT DETECTION -->
         <div class="img-card card-tilt-left card-float-1">
           <div class="card-inner">
             <div class="card-img-wrap">
-              <!-- Replace src with your image -->
               <img
-                src="./IMGs/i1.png"
+                src="./IMGs_add_your_own/i1.png"
                 alt="Squat form analysis"
                 onerror="this.parentElement.classList.add('img-placeholder')"
               />
+
               <div class="card-scan-line"></div>
             </div>
+
             <div class="card-corner tl"></div>
             <div class="card-corner tr"></div>
             <div class="card-corner bl"></div>
@@ -125,17 +145,19 @@
           </div>
         </div>
 
-        <!-- Card 2 — tall center -->
+        <!-- IMAGE 2: DEADLIFT ANALYSIS -->
         <div class="img-card card-center card-float-2">
           <div class="card-inner">
             <div class="card-img-wrap">
               <img
-                src="./IMGs/i2.png"
-                alt="Deadlift posture feedback"
+                src="./IMGs_add_your_own/i2.jpg"
+                alt="Deadlift posture analysis"
                 onerror="this.parentElement.classList.add('img-placeholder')"
               />
+
               <div class="card-scan-line"></div>
             </div>
+
             <div class="card-corner tl"></div>
             <div class="card-corner tr"></div>
             <div class="card-corner bl"></div>
@@ -143,17 +165,19 @@
           </div>
         </div>
 
-        <!-- Card 3 -->
+        <!-- IMAGE 3: EXERCISE POSE DETECTION -->
         <div class="img-card card-tilt-right card-float-3">
           <div class="card-inner">
             <div class="card-img-wrap">
               <img
-                src="./IMGs/i3.png"
-                alt="Overhead press alignment"
+                src="./IMGs_add_your_own/i3.jpg"
+                alt="Exercise pose detection"
                 onerror="this.parentElement.classList.add('img-placeholder')"
               />
+
               <div class="card-scan-line"></div>
             </div>
+
             <div class="card-corner tl"></div>
             <div class="card-corner tr"></div>
             <div class="card-corner bl"></div>
@@ -161,16 +185,19 @@
           </div>
         </div>
 
+        <!-- IMAGE 4: REP COUNTING -->
         <div class="img-card card-tilt-right card-float-4">
-          <div class="card-inner"> 
+          <div class="card-inner">
             <div class="card-img-wrap">
               <img
-                src="./IMGs/i4.png"
-                alt="Overhead press alignment"
+                src="./IMGs_add_your_own/i4.png"
+                alt="Exercise repetition counting"
                 onerror="this.parentElement.classList.add('img-placeholder')"
               />
+
               <div class="card-scan-line"></div>
             </div>
+
             <div class="card-corner tl"></div>
             <div class="card-corner tr"></div>
             <div class="card-corner bl"></div>
@@ -178,16 +205,19 @@
           </div>
         </div>
 
+        <!-- IMAGE 5: AI FORM FEEDBACK -->
         <div class="img-card card-center card-float-5">
           <div class="card-inner">
             <div class="card-img-wrap">
               <img
-                src="./IMGs/i5.png"
-                alt="Overhead press alignment"
+                src="./IMGs_add_your_own/i5.avif"
+                alt="AI workout form feedback"
                 onerror="this.parentElement.classList.add('img-placeholder')"
               />
+
               <div class="card-scan-line"></div>
             </div>
+
             <div class="card-corner tl"></div>
             <div class="card-corner tr"></div>
             <div class="card-corner bl"></div>
@@ -195,22 +225,26 @@
           </div>
         </div>
 
+        <!-- IMAGE 6: LIVE WORKOUT SCREEN -->
         <div class="img-card card-tilt-left card-float-6">
           <div class="card-inner">
             <div class="card-img-wrap">
               <img
-                src="./IMGs/i6.png"
-                alt="Overhead press alignment"
+                src="./IMGs_add_your_own/i6.jpg"
+                alt="AI Gym Coach live workout screen"
                 onerror="this.parentElement.classList.add('img-placeholder')"
               />
+
               <div class="card-scan-line"></div>
             </div>
+
             <div class="card-corner tl"></div>
             <div class="card-corner tr"></div>
             <div class="card-corner bl"></div>
             <div class="card-corner br"></div>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -218,7 +252,12 @@
     <section class="demo" id="demo">
       <div class="section-header center-header">
         <span class="section-tag">// DEMO</span>
-        <h2 class="section-title">See it in<br /><em>action</em></h2>
+
+        <h2 class="section-title">
+          See it in<br />
+          <em>action</em>
+        </h2>
+
         <p class="section-desc">
           Watch the AI detect and correct form errors in real-time. No hardware
           required — just your phone or webcam.
@@ -227,38 +266,46 @@
 
       <div class="video-wrapper" id="demo-video">
         <div class="video-glow"></div>
+
         <div class="video-container">
           <div class="video-corner tl"></div>
           <div class="video-corner tr"></div>
           <div class="video-corner bl"></div>
           <div class="video-corner br"></div>
+
           <div class="video-status">
             <span class="dot pulse-dot"></span>
             <span>DEMO</span>
           </div>
-          <!-- Replace with your video. Options:
-             MP4:    <video src="your-demo.mp4" controls></video>
-             YouTube: <iframe src="https://www.youtube.com/embed/YOUR_ID" ...></iframe>
-        -->
-          <video src="videos/video.mp4" controls playsinline></video>
-          <!-- <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen></iframe> -->
+<iframe
+  src="https://www.youtube.com/embed/O1VXq5rUXTI"
+  title="AI Fitness Trainer Demo"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen
+></iframe>
+
         </div>
       </div>
 
-      <!-- feature callouts below video -->
+      <!-- FEATURES -->
       <div class="feature-row">
         <div class="feature">
           <span class="feature-icon">⬡</span>
           <strong>Pose Detection</strong>
         </div>
+
         <div class="feature">
           <span class="feature-icon">⬡</span>
           <strong>Audio Feedback</strong>
         </div>
+
         <div class="feature">
           <span class="feature-icon">⬡</span>
           <strong>Rep Counter</strong>
         </div>
+
         <div class="feature">
           <span class="feature-icon">⬡</span>
           <strong>Works in Real-time</strong>
@@ -269,21 +316,26 @@
     <!-- CONTACT SECTION -->
     <section class="contact" id="contact">
       <div class="contact-inner">
+
         <span class="section-tag">// LET'S CONNECT</span>
+
         <h2 class="contact-title">
-          Built by a human.<br /><em>Backed by data.</em>
+          Built by a human.<br />
+          <em>Backed by data.</em>
         </h2>
+
         <p class="contact-desc">
           Open to opportunities in ML engineering, computer vision, and AI
           product roles.
         </p>
 
         <div class="social-grid">
-          <!-- LinkedIn -->
+
+          <!-- LINKEDIN -->
           <a
-            href="https://www.linkedin.com/in/prince-khunt-linked-in/"
+            href="https://www.linkedin.com/in/vaishnavi-dhamale"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             class="social-btn"
             aria-label="LinkedIn"
           >
@@ -299,14 +351,15 @@
                 />
               </svg>
             </span>
+
             <span class="social-label">LinkedIn</span>
           </a>
 
-          <!-- GitHub -->
+          <!-- GITHUB -->
           <a
-            href="https://github.com/PrinceKhunt16"
+            href="https://github.com/vaishnavi2608star"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             class="social-btn"
             aria-label="GitHub"
           >
@@ -322,35 +375,13 @@
                 />
               </svg>
             </span>
+
             <span class="social-label">GitHub</span>
           </a>
 
-          <!-- Twitter / X -->
+          <!-- EMAIL -->
           <a
-            href="https://twitter.com/prince_khunt_"
-            target="_blank"
-            rel="noopener"
-            class="social-btn"
-            aria-label="Twitter"
-          >
-            <span class="social-icon">
-              <svg
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                width="22"
-                height="22"
-              >
-                <path
-                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
-                />
-              </svg>
-            </span>
-            <span class="social-label">Twitter</span>
-          </a>
-
-          <!-- Gmail -->
-          <a
-            href="mailto:princekhunt04@gmail.com"
+            href="mailto:vaishbd2608@gmail.com"
             class="social-btn"
             aria-label="Email"
           >
@@ -366,14 +397,18 @@
                 />
               </svg>
             </span>
+
             <span class="social-label">Gmail</span>
           </a>
+
         </div>
       </div>
 
+      <!-- FOOTER -->
       <footer class="footer">
         <span>© 2026 AI GYM Trainer — Real-time AI Gym Trainer</span>
       </footer>
+
     </section>
   </body>
 </html>
